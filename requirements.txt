@@ -1,0 +1,9 @@
+akshare
+requests
+numpy
+pandas
+aiohttp
+pydantic
+loguru
+rich
+pyyaml
