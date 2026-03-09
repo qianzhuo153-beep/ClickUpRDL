@@ -1,0 +1,16 @@
+stocks:
+  - symbol: "600163"
+    name: "中闽能源"
+    initial_belief: 0.60
+    threshold_buy: 0.70
+    threshold_sell: 0.40
+  - symbol: "300975"
+    name: "商络电子"
+    initial_belief: 0.40
+    threshold_buy: 0.65
+    threshold_sell: 0.35
+
+market_params:
+  lmsr_b: 100000
+  update_interval: 3
+  max_retries: 3
